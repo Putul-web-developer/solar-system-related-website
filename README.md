@@ -103,6 +103,6 @@ The primary objective of this project is to spread awareness about renewable ene
 
 ## Developer
 
-Developed by [Your Name]
+Developed by Putul kumari
 
 Frontend Developer | MERN Stack Developer
